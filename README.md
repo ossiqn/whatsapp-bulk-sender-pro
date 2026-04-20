@@ -1,31 +1,43 @@
-# WhatsApp Bulk Sender Pro (Ultimate Edition)
+🚀 WhatsApp Bulk Sender Pro (Ultimate Edition)
 
-WhatsApp Web otomasyonunu API destegi ve gelismis anti-ban algoritmalariyla birlestiren, profesyonel kullanim icin tasarlanmis ust duzey toplu mesaj gonderim sistemidir.
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Node.js Version](https://img.shields.io/badge/node-%3E%3D16.0.0-green.svg)
+![Build: Stable](https://img.shields.io/badge/Build-Stable-blue.svg)
 
-## Ozellikler
+A professional-grade, high-performance WhatsApp Web automation system designed for bulk messaging with advanced anti-ban algorithms and REST API support.
 
-* **Gelismiş Anti-Ban Sistemi:** Mesaj gonderimi oncesi "yaziyor..." durumu simule edilir ve rastgele gecikmelerle WhatsApp algoritmalari asilir.
-* **Nested Spintax:** `{Merhaba|{Selam|Naber}}` gibi ic ice gecebilen mesaj varyasyonlari ile her kullaniciya tamamen benzersiz mesajlar iletilir.
-* **Express.js API:** Botu dis dunya ile konusturabilir, kendi web panelinize veya CRM sisteminize entegre edebilirsiniz.
-* **JSON Raporlama:** Gonderilen ve gonderilemeyen numaralar otomatik olarak `rapor.json` dosyasina islenir, boylece mükerrer gonderim engellenir.
-* **Medya Destegi:** Resim ve dosya gonderimi ile mesajlarinizi zenginlestirebilirsiniz.
-* **Sistem Loglari:** Tum surecler anlik olarak hem konsola hem de `system.log` dosyasina kaydedilir.
+---
 
-## Kurulum
+## 🌟 Key Features
 
-Sistemi calistirmak icin asagidaki adimlari takip edin:
+| Feature | Description |
+| :--- | :--- |
+| **Advanced Anti-Ban** | Simulates human behavior with "typing..." status and randomized delays. |
+| **Nested Spintax** | Supports complex variations like `{Hi\|{Hello\|Hey}}` for unique messages. |
+| **Express.js API** | Integrated server to trigger messages via external web panels or CRMs. |
+| **Smart Reporting** | Automatically logs results to `rapor.json` to prevent duplicate sends. |
+| **Media Support** | Send images, documents, and files seamlessly with your messages. |
+| **System Logs** | Real-time logging to both console and `system.log` for debugging. |
 
-\`\`\`bash
-git clone https://github.com/ossiqn/whatsapp-bulk-sender-pro.git
+---
+
+## 🛠 Installation
+
+Follow these steps to set up the environment and start the engine:
+
+```bash
+# Clone the repository
+git clone [https://github.com/ossiqn/whatsapp-bulk-sender-pro.git](https://github.com/ossiqn/whatsapp-bulk-sender-pro.git)
+
+# Enter the directory
 cd whatsapp-bulk-sender-pro
+
+# Install dependencies
 npm install
-\`\`\`
+⚙️ Configuration
+Manage all settings via the config object in index.js.
 
-## Yapilandirma
-
-`index.js` dosyasi icindeki `config` objesi uzerinden tum ayarlari yonetebilirsiniz:
-
-\`\`\`javascript
+JavaScript
 const config = {
     apiPort: 3000,
     apiToken: "OSSIQN_SECRET_2026",
@@ -33,37 +45,37 @@ const config = {
     maxDelay: 35000,
     targetNumbers: ["905320000000"],
     messageTemplate: "{Merhaba|Selam} bu bir test mesajidir.",
-    mediaPath: "./resim.jpg"
+    mediaPath: "./resim.jpg" // Leave empty if not sending media
 };
-\`\`\`
+🚀 Usage
+To fire up the system, run:
 
-## Kullanim
-
-Botu baslatmak icin:
-
-\`\`\`bash
+Bash
 node index.js
-\`\`\`
+Once the QR code appears, scan it with your WhatsApp mobile app to establish the connection.
 
-Ekrana gelen QR kodu WhatsApp uygulamanizdan okutmaniz yeterlidir.
+🔌 API Integration
+You can trigger messages from external systems using the following REST endpoint:
 
-## API Entegrasyonu
-
-Harici sistemlerden mesaj tetiklemek icin asagidaki endpoint'i kullanabilirsiniz:
-
-\`\`\`bash
+Bash
 curl -X POST http://localhost:3000/api/send \
 -H "Content-Type: application/json" \
--d '{"token": "OSSIQN_SECRET_2026", "number": "905320000000", "message": "API Mesaji"}'
-\`\`\`
+-d '{
+  "token": "OSSIQN_SECRET_2026",
+  "number": "905320000000",
+  "message": "This is a message sent via API"
+}'
+📡 Community & Support
+Stay updated with the latest security news, tools, and scripts:
 
-## Iletisim ve Destek
+Telegram (Main): t.me/ossiqn
 
-Projelerimizi takip etmek ve destek almak icin:
+Telegram Archive: t.me/ossiqnarsiv
 
-* **Telegram:** [t.me/ossiqn](https://t.me/ossiqn)
-* **Instagram:** [instagram.com/ossiqnstwo](https://instagram.com/ossiqnstwo)
-* **Forum:** [www.blueshield.com.tr](https://www.blueshield.com.tr/)
+Security News: t.me/BlueShieldNews
 
----
-**Developed by OSSIQN Team**
+Instagram: instagram.com/ossiqnstwo
+
+Official Forum: www.blueshield.com.tr
+
+Developed with ❤️ by OSSIQN Team
